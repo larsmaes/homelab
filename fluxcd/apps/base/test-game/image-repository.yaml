@@ -6,3 +6,6 @@ metadata:
 spec:
   image: ghcr.io/larsmaes/test-game
   interval: 1m0s
+  secretRef:
+    name: homelab
+    namespace: flux-system
