@@ -6,7 +6,7 @@ metadata:
   namespace: test-game
 spec:
   interval: 1h0m0s
-  path: .
+  path: ./deploy/k8s
   prune: true
   sourceRef:
     kind: GitRepository
