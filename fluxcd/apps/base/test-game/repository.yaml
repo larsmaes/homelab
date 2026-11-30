@@ -1,1 +1,13 @@
-#placeholder
+---
+apiVersion: source.toolkit.fluxcd.io/v1
+kind: GitRepository
+metadata:
+  name: test-game
+  namespace: flux-system
+spec:
+  interval: 1m0s
+  ref:
+    branch: main
+  secretRef:
+    name: homelab
+  url: ssh://git@github.com/larsmaes/test-game
