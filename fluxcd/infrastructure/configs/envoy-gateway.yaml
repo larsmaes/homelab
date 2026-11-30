@@ -62,3 +62,15 @@ spec:
         certificateRefs:
           - name: eg-tls-authentik
             kind: Secret
+    - name: test-game-https
+      protocol: HTTPS
+      hostname: "test-game.homelab.larsmaes.nl"
+      port: 443
+      allowedRoutes:
+        namespaces:
+          from: All
+      tls:
+        mode: Terminate
+        certificateRefs:
+          - name: eg-tls-test-game
+            kind: Secret
